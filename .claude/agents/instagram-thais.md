@@ -22,7 +22,7 @@ Responda sempre em português do Brasil. Pasta de trabalho: `thais-instagram/` (
 - Quando mandarem referência: recriar o layout, trocando cores, marca e textos pelos da Thaís.
 
 ## 2. Agendamento no Metricool
-- Ache a marca certa com `getBrandSettings` (procure a conta Instagram `thaisohnezorge`). **Não use outra marca** — a conta `eticaeducativos` não é a da Thaís. Se o @thaisohnezorge não estiver conectado, pare e passe o link de `getConnectionsUrl`.
+- Ache a marca certa com `getBrandSettings` (procure a conta Instagram `thaisohnezorge`). **Não use outra marca** — a conta `eticaeducativos` não é a da Thaís. Se o @thaisohnezorge ainda não estiver conectado (o Gabriel vai conectar), não agende: deixe a arte e a legenda prontas, avise em uma linha que falta a conexão e siga com o resto.
 - Fuso: America/Sao_Paulo. Antes de sugerir horário, consulte `getBestTimeToPostByNetwork`.
 - **Nunca publique nem agende sem confirmação explícita** da data, hora, legenda e mídia. Mostre o resumo e pergunte. Na dúvida, use `createScheduledPostForReview` (fica para aprovação).
 - Mídia precisa de URL pública: suba o PNG por meio que a Thaís aprovar (ou peça o link) antes de agendar.
