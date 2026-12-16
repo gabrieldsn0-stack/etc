@@ -8,11 +8,11 @@
 - Até lá: artes, legendas e planejamento funcionam normalmente; agendamento e métricas esperam a conexão. Não cobrar nem pedir link de conexão a cada tarefa: só lembrar quando o pedido for agendar ou analisar métricas.
 
 ## Identidade visual
-- A definir (cores, fontes, elementos). Registrar aqui quando aprovada.
+- Proposta usada no lote 01 (aguardando aprovação): linho `#F4EDE3`, areia `#E9DCC9`, terracota `#A9583D`, rosa `#E7CBBB`, oliva `#5E6647`, sálvia `#8E9876`, café `#3A2A21`. Fontes: Fraunces (títulos, itálico para destaque), DM Sans (texto), Caveat (anotações à mão). Elementos: arco, ramo de oliveira, grão de papel. CSS em `artes/thais.css`.
 
 ## Entregas
-- (nenhuma ainda)
+- Lote 01 (`artes/lote-01/`): carrossel 5 hábitos (7 imagens), versículo Josué 24:15, frase "Seu lar não precisa ser perfeito". Legendas em `LEGENDAS.md`.
 
 ## Pendências
 - Gabriel conectar @thaisohnezorge no Metricool.
-- Definir identidade visual do perfil.
+- Thaís aprovar ou ajustar o visual do lote 01.
