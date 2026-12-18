@@ -1,6 +1,6 @@
 # Instagram da Thaís — contexto
 
-**Perfil:** @thaisohnezorge · **Nicho:** fé e família · **Fuso:** America/Sao_Paulo
+**Perfil:** @thaisohnezorge · **Nicho:** fé e maternidade · **Fuso:** America/Sao_Paulo
 **Agente:** `.claude/agents/instagram-thais.md`
 
 ## Metricool
