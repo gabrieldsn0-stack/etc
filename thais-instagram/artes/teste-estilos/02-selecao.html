@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../thais.css">
+<style>
+.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%}
+.sombra{position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,15,8,.55) 0%,rgba(25,15,8,.25) 40%,rgba(25,15,8,0) 55%)}
+.bloco{position:absolute;left:0;right:0;top:96px;display:flex;flex-direction:column;align-items:center;font-family:Outfit;color:#FFF5D9}
+.meta{width:660px;display:flex;justify-content:space-between;font-size:28px;margin-bottom:8px}
+.meta b{font-weight:700}
+.grande{font-weight:700;font-size:144px;line-height:.86;letter-spacing:-.035em;text-align:center}
+.sel{position:relative;display:inline-block;margin-top:14px;padding:0 22px 10px;background:rgba(60,50,10,.55)}
+.sel::before,.sel::after{content:"";position:absolute;width:5px;background:#F5C842;top:-4px;bottom:-4px}
+.sel::before{left:-2px}.sel::after{right:-2px}
+.sel i,.sel u{position:absolute;width:24px;height:24px;border-radius:50%;background:#F5C842}
+.sel i{left:-11px;top:-22px}.sel u{right:-11px;bottom:-22px}
+</style>
+<div class="arte sem-grao">
+  <img class="foto" src="foto-museu.jpg" alt="">
+  <div class="sombra"></div>
+  <div class="bloco">
+    <div class="meta"><span>2026</span><b>thaís</b></div>
+    <div class="grande">tudo que<br>vivi em</div>
+    <div class="grande sel"><i></i>dezembro<u></u></div>
+  </div>
+</div>
